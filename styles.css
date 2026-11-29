@@ -2,13 +2,19 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #f4f4f4;
     line-height: 1.6;
+
+    background: linear-gradient(
+        to bottom,
+        #046915,
+        #4a90e2,
+        #f4f4f4
+    );
 }
 
 /* Header */
 header {
-    background-color: #003366;
+    background-color: #006650;
     color: white;
     text-align: center;
     padding: 20px;
@@ -57,7 +63,7 @@ header {
 }
 /* Navigation */
 nav {
-    background-color: #0055aa;
+    background-color: #67aca0;
     padding: 10px;
 }
 
@@ -79,7 +85,7 @@ nav a {
 }
 
 nav a:hover {
-    color: yellow;
+    color: rgb(41, 160, 124);
 }
 
 .feature-card {
@@ -130,7 +136,7 @@ textarea {
 }
 
 button {
-    background-color: #0055aa;
+    background-color: #1d5e9e;
     color: white;
     padding: 10px 20px;
     border: none;
@@ -138,12 +144,12 @@ button {
 }
 
 button:hover {
-    background-color: #003366;
+    background-color: #03b8be;
 }
 
 /* Welcome Message */
 #welcomeMessage {
     text-align: center;
-    color: #003366;
+    color: #0ec5a7;
     margin-top: 20px;
 }

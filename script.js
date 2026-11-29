@@ -17,7 +17,30 @@ else {
 
 }
 
+// Create a new paragraph dynamically
 
+const newProjectInfo =
+    document.createElement("p");
+
+newProjectInfo.innerText =
+    "Recently, I completed several JavaScript projects involving DOM manipulation, event handling, and GitHub Pages deployment.";
+
+document.getElementById("about")
+    .appendChild(newProjectInfo);
+
+// Modify existing elements
+
+const aboutHeading =
+    document.querySelector("#about h2");
+
+aboutHeading.innerText =
+    "About Me & Career Goals";
+
+const featuredSection =
+    document.getElementById("featured");
+
+featuredSection.style.border =
+    "3px solid #0055aa";
 
 // Display Skills Using a Loop
 // ======================================
@@ -46,6 +69,28 @@ skills.forEach(function(skill) {
 
 });
 
+// Timed notification
+
+setTimeout(function() {
+
+    const notification =
+        document.createElement("p");
+
+    notification.innerText =
+        "Welcome! Thanks for visiting my portfolio.";
+
+    notification.style.backgroundColor =
+        "#a2e4f5";
+
+    notification.style.padding =
+        "10px";
+
+    notification.style.textAlign =
+        "center";
+
+    document.body.prepend(notification);
+
+}, 2000);
 
 
 // Featured Content Logic
@@ -100,15 +145,48 @@ document.getElementById(
         event.preventDefault();
 
         const name =
-            document.getElementById(
-                "name"
-            ).value;
+            document.getElementById("name").value;
 
-        alert(
-            "Thanks, " +
-            name +
-            ", your message has been sent!"
-        );
+        const email =
+            document.getElementById("email").value;
+
+        const subject =
+            document.getElementById("subject").value;
+
+        const message =
+            document.getElementById("message").value;
+
+        // Validate form
+
+        if (
+            name.trim() === "" ||
+            email.trim() === "" ||
+            subject.trim() === "" ||
+            message.trim() === ""
+        ) {
+
+            alert(
+                "Please complete all fields before submitting the form."
+            );
+
+            return;
+        }
+
+        const formMessage =
+            document.getElementById(
+                "formMessage"
+            );
+
+        formMessage.innerText =
+            "Sending message...";
+
+        setTimeout(function() {
+
+            formMessage.innerText =
+                "Message sent successfully! Thank you, " +
+                name + ".";
+
+        }, 3000);
 
     }
 );
