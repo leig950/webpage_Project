@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a personal portfolio website created as part of the Web Application Programming coursework at ECPI University. The website showcases my skills, projects, and contact information while demonstrating the use of HTML, CSS, and JavaScript to create an interactive user experience.
+This project is a personal portfolio website created as part of the Web Application Programming coursework at ECPI University. The website showcases skills, projects, and contact information through the use of HTML, CSS, and JavaScript to create an interactive user experience.
 
 ## Author
 
