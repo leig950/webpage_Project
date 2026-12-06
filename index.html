@@ -12,7 +12,23 @@
 
 
 <body>
-    
+    <div id="welcomeModal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>Welcome!</h2>
+
+        <p>
+            This page is a work in progress.
+        </p>
+
+        <button id="closeModal">
+            Close
+        </button>
+
+    </div>
+
+</div>
     <!-- Welcome message populated by JavaScript -->
     <h1 id="welcomeMessage">Welcome!</h1>
     
@@ -122,7 +138,9 @@
             <label for="message">Message:</label><br>
             <textarea id="message" name="message"></textarea><br><br>
 
-            <button id="submitButton">Submit</button>
+            <button id="submitButton" title="Click to send your message!">
+                Submit
+            </button>
 
             <p id="formMessage"></p>
           

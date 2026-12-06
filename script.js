@@ -1,23 +1,5 @@
-// Ask for user name
-var userName = prompt("Please enter your name:");
-
-var welcomeMessage =
-    document.getElementById("welcomeMessage");
-
-if (userName !== null && userName.trim() !== "") {
-
-    welcomeMessage.innerText =
-        "Welcome, " + userName + "!";
-
-}
-else {
-
-    welcomeMessage.innerText =
-        "Welcome to my portfolio!";
-
-}
-
 // Create a new paragraph dynamically
+// ======================================
 
 const newProjectInfo =
     document.createElement("p");
@@ -80,7 +62,7 @@ setTimeout(function() {
         "Welcome! Thanks for visiting my portfolio.";
 
     notification.style.backgroundColor =
-        "#a2e4f5";
+        "#62b5ca";
 
     notification.style.padding =
         "10px";
@@ -120,18 +102,78 @@ else {
 // ======================================
 
 const darkModeToggle =
-    document.getElementById("darkMode");
+    document.getElementById(
+        "darkMode"
+    );
 
-darkModeToggle.addEventListener("change",
-function() {
 
-    document.body.classList.toggle(
+// Load saved preference
+
+if (
+    localStorage.getItem(
+        "darkMode"
+    ) === "enabled"
+) {
+
+    document.body.classList.add(
         "dark-mode"
     );
 
-});
+    darkModeToggle.checked =
+        true;
+
+}
 
 
+// Save preference
+
+darkModeToggle.addEventListener(
+    "change",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "enabled"
+            );
+
+        }
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "disabled"
+            );
+
+        }
+
+    }
+);
+
+// Close modal
+// ======================================
+document.getElementById(
+    "closeModal"
+).addEventListener(
+    "click",
+    function() {
+
+        document.getElementById(
+            "welcomeModal"
+        ).style.display =
+            "none";
+
+    }
+);
 
 // Contact Form Submission
 // ======================================
