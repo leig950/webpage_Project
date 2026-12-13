@@ -246,6 +246,15 @@ projectData.forEach(function(project) {
     image.src = project.image;
     image.alt = project.title;
     image.className = "project-image";
+    // Make the project image clickable
+    const imageLink = document.createElement("a");
+
+    imageLink.href = project.link;
+    imageLink.target = "_blank";
+    imageLink.rel = "noopener noreferrer";
+
+    // Place the image inside the link
+    imageLink.appendChild(image);
 
     // Create project title
     const title = document.createElement("h3");
@@ -263,7 +272,7 @@ projectData.forEach(function(project) {
     link.rel = "noopener noreferrer";
 
     // Add elements to project card
-    card.appendChild(image);
+    card.appendChild(imageLink);
     card.appendChild(title);
     card.appendChild(summary);
     card.appendChild(link);
